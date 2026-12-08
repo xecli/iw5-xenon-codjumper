@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/images/header.png" width="600" alt="CodJumper v1.0.0: the jumping mode for MW3 on Xbox 360, with bounce maps for every map"></p>
+<p align="center"><img src="docs/images/header.png" width="888" alt="CodJumper v1.0.0: the jumping mode for MW3 on Xbox 360, with bounce maps for every map"></p>
 
 <p align="center">
   <a href="#what-you-need"><img src="docs/images/badge-platform.svg" alt="Platform: Xbox 360, MW3 TU24"></a>
@@ -10,8 +10,6 @@
   <a href="https://www.patreon.com/c/XeCLI"><img src="docs/images/button-patreon.svg" width="250" height="40" alt="Support us on Patreon"></a>
   <a href="https://x.com/saveeditors"><img src="docs/images/button-x.svg" width="250" height="40" alt="Follow us on X: @saveeditors"></a>
 </p>
-
-<h1 align="center">CodJumper for MW3 Xbox 360</h1>
 
 <p align="center">
   <a href="#turning-it-on"><b>Turn it on</b></a> ·
