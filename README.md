@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/images/header.png" width="888" alt="CodJumper v1.0.0: the jumping mode for MW3 on Xbox 360, with bounce maps for every map"></p>
+<p align="center"><img src="docs/images/header.png" width="600" alt="CodJumper v1.0.0: the jumping mode for MW3 on Xbox 360, with bounce maps for every map"></p>
 
 <p align="center">
   <a href="#what-you-need"><img src="docs/images/badge-platform.svg" alt="Platform: Xbox 360, MW3 TU24"></a>
