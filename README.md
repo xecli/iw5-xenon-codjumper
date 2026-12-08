@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/7fyndzCjkk"><img src="docs/images/button-discord.svg" width="250" height="40" alt="Join us on Discord"></a>
+  <a href="https://discord.gg/ANHJMytHd7"><img src="docs/images/button-discord.svg" width="250" height="40" alt="Join us on Discord"></a>
   <a href="https://www.patreon.com/c/XeCLI"><img src="docs/images/button-patreon.svg" width="250" height="40" alt="Support us on Patreon"></a>
   <a href="https://x.com/saveeditors"><img src="docs/images/button-x.svg" width="250" height="40" alt="Follow us on X: @saveeditors"></a>
 </p>
