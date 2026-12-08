@@ -46,8 +46,8 @@ The `mod` folder holds the compiled scripts (`.gscbin`) the console loads and th
 ## Turning it on
 
 1. The [CodXe IW5](https://github.com/xecli/codxe/tree/iw5) zip already puts the `codjumper` folder in
-   `_codxe\games\iw5\mods\`. If it is missing, copy the contents of this repository's `mod` folder into a folder
-   named `codjumper` there.
+   `_codxe\games\iw5\mods\`. If it is missing, download `codjumper-v1.0.0.zip` from the
+   [Releases page](https://github.com/xecli/iw5-xenon-codjumper/releases) and copy its `codjumper` folder there.
 2. In `_codxe\games\iw5\codxe.json`, set `"active_mod": "codjumper"`. CodJumper then replaces the current active mod
    until you set the line back. Base mods such as `bot_warfare` stay loaded; take them out of `base_mods` to play
    CodJumper on its own.
